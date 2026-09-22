@@ -30,11 +30,13 @@ tug = ["bookmark", "advance", "--to", "@-"]
 default-command = "status"
 diff-formatter = "delta"
 
-# jjui sets COLUMNS to its preview pane width; delta would otherwise size
-# side-by-side output to the full terminal.
+# jj captures delta's output, so delta can't see the terminal width. Use
+# COLUMNS (set by jjui to its preview pane width), else ask the tty.
 [merge-tools.delta]
 program = "sh"
-diff-args = ["-c", "delta --paging=never ${COLUMNS:+--width=$COLUMNS} \"$0\" \"$1\"", "$left", "$right"]
+diff-args = ["-c", 'w=${COLUMNS:-$(stty size </dev/tty 2>/dev/null | cut -d" " -f2)}; delta --paging=never ${w:+--width=$w} "$0" "$1"', "$left", "$right"]
+# delta exits 1 when files differ, like diff.
+diff-expected-exit-codes = [0, 1]
 
 # Show the diff in the description editor, like git's commit.verbose.
 # Unprefixed after ignore-rest so nvim's jjdescription syntax highlights it.
