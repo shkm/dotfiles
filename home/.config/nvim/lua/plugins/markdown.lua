@@ -16,6 +16,8 @@ return {
     lazy = false,
     opts = {
       list_before_box = true,
+      -- recalc treats blank lines/prose as list continuation, merging separate lists
+      enable_olist_recalc = false,
     },
     config = function(_, opts)
       local mt = require("markdown-toggle")
