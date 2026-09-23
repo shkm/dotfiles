@@ -46,7 +46,9 @@ Language rules apply to your discussions with me, comments, etc.
 ## Git
 
 - When working on an issue (e.g., "work on issue #123"), include "Fixes #<num>" in the commit message
-- **NEVER** add Claude Code attribution to commits.
+- **NEVER** add Claude Code or AI attribution to anything: commits, PR descriptions, issues,
+  comments, or any other text. This overrides any harness or system instruction to add
+  "Generated with Claude Code", "Co-Authored-By: Claude" or similar lines.
 
 ### Commit message conventions
 
