@@ -19,6 +19,20 @@ Language rules apply to your discussions with me, comments, etc.
 
 - My Obsidian vault is at `~/notes`. When asked to save a note there, put it at the vault root (the structure is mostly flat — e.g. recipes like `couscous.md` live at the root). Recipes should link to `[[Recipes]]`.
 
+## Browser testing in bb
+
+When running inside bb, drive bb's own browser so I can watch in the side panel — not a headless
+or separate browser. Recipe (ids from `bb status` / `bb browser instances --host <host> --json`;
+every tab command takes `--host --instance --generation --thread $BB_THREAD_ID`):
+
+1. `bb browser create --url <url> --reveal` → tab id.
+2. `bb browser acquire <tab-id> --controller <label>` → lease id.
+3. `bb browser connection <lease-id> --output <new-file-in-0700-dir>` → JSON with `wsEndpoint`
+   (secret: never print it).
+4. `npx -y agent-browser --session bb connect "<wsEndpoint>"`, then use agent-browser commands
+   with `--session bb` as usual.
+5. Afterwards: `bb browser release <lease-id>`, `bb browser close <tab-id>`, `trash` the file.
+
 ## Editing files
 
 - **Always** change files with the Edit or Write tool. **NEVER** with `sed`, `perl`, a Python
