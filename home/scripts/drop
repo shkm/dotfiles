@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+#
+# Puts one or more paths onto a new Dropover shelf.
+
+set -Eeuo pipefail
+
+usage() {
+  local exit_code="${1:-1}"
+
+  echo "Usage: drop <path>..."
+
+  exit "$exit_code"
+}
+
+main() {
+  if [[ $# -eq 0 ]]; then usage; fi
+  if [[ "$1" = "--help" ]]; then usage 0; fi
+
+  open -a Dropover "$@"
+}
+
+main "$@"
