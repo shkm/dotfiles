@@ -1,6 +1,3 @@
-[submodule "home/.local/share/fish-plugins/fzf"]
-	path = home/.local/share/fish-plugins/fzf
-	url = https://github.com/PatrickF1/fzf.fish.git
 [submodule "home/.local/share/fish-plugins/foreign-env"]
 	path = home/.local/share/fish-plugins/foreign-env
 	url = https://github.com/oh-my-fish/plugin-foreign-env.git
