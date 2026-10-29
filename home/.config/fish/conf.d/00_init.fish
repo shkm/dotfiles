@@ -3,9 +3,6 @@ set fish_plugins_path ~/.local/share/fish-plugins
 # Disable greeting
 set -U fish_greeting
 
-# FZF's legacy keybindings conflict with Fish
-set -U FZF_LEGACY_KEYBINDINGS 0
-
 function fish_title
     basename (pwd)
 end
