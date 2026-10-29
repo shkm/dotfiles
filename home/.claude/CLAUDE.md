@@ -15,9 +15,9 @@ Language rules apply to your discussions with me, comments, etc.
 - Work with minimum viable deliverables. Splitting up a large feature into smaller features, with each feature adding some small value where possible.
 - Avoid excessive comments. Only add a comment when it is genuinely useful (explains a non-obvious "why", not the "what"), and keep it concise. Don't narrate code that speaks for itself. These comments live forever; if you are simply explaining to me, then do not write a comment in code but discuss.
 
-## Obsidian vault
+## Notes
 
-- My Obsidian vault is at `~/notes`. When asked to save a note there, put it at the vault root (the structure is mostly flat — e.g. recipes like `couscous.md` live at the root). Recipes should link to `[[Recipes]]`.
+- My Obsidian vault is at `~/notes`. These are just markdown files. When asked to save a note there, put it at the vault root (the structure is mostly flat — e.g. recipes like `couscous.md` live at the root).
 
 ## Browser testing in bb
 
