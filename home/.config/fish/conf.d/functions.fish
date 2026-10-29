@@ -30,9 +30,3 @@ function tempe
         chmod -R 0700 .
     end
 end
-
-function reload!
-    set config $__fish_config_dir/config.fish
-    echo "Reloading config from $config"
-    source $config
-end
