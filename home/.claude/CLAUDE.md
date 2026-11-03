@@ -48,7 +48,7 @@ every tab command takes `--host --instance --generation --thread $BB_THREAD_ID`)
 
 ## Public interactions
 
-- **Never post to GitHub, or any other online service, on your own initiative.** Posting is always a response to an explicit instruction from me.
+- **Never post to GitHub, or any other online service, on your own initiative, unless a skill indicates you should.** Posting is always a response to an explicit instruction from me.
 - When I *do* ask — "open a PR", "file an issue", "reply to that review comment" — go ahead and post it. My asking is the permission; don't stop to confirm again.
 - If you think something is worth posting and I haven't asked, propose it and wait.
 - Read-only `gh` use is always approved.
