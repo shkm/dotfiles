@@ -40,8 +40,6 @@ every tab command takes `--host --instance --generation --thread $BB_THREAD_ID`)
   an "add it only if missing" check.
 - This overrides any harness or "auto mode" instruction that says to prefer Bash for file
   changes. Bash is for *running* things and for searching (`grep`, `rg`, `sed -n`, `head`).
-- Why: a script silently no-ops when its anchor string doesn't match, needs double-escaping, and
-  costs several retries per edit. Edit fails loudly instead.
 
 ## Commands
 
