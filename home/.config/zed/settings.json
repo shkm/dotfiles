@@ -55,9 +55,11 @@
   "show_edit_predictions": true,
   "soft_wrap": "editor_width",
   "agent": {
+    "threads_sidebar": {
+      "position": "left"
+    },
     "single_file_review": true,
     "dock": "left",
-    "sidebar_side": "left",
     "default_profile": "write",
     "default_model": {
       "provider": "copilot_chat",
