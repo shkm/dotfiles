@@ -189,6 +189,7 @@
 
   # etc
   cat = show
+	last-message = "!f() { message_file=$(git rev-parse --path-format=absolute --git-path COMMIT_EDITMSG) || return; if [ ! -f \"$message_file\" ]; then printf '%s\\n' 'No saved commit message for this worktree.' >&2; return 1; fi; awk '/^# ------------------------ >8 ------------------------$/ { exit } { print }' \"$message_file\" | git stripspace --strip-comments; }; f"
 [gpg]
 	format = ssh
 
