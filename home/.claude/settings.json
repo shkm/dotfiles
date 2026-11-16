@@ -34,7 +34,7 @@
       "~"
     ]
   },
-  "model": "opus",
+  "model": "opus[1m]",
   "hooks": {
     "PreToolUse": [
       {
@@ -152,12 +152,12 @@
   "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
   "autoCompactEnabled": false,
+  "switchModelsOnFlag": false,
   "terminalProgressBarEnabled": false,
   "agentPushNotifEnabled": true,
   "voiceEnabled": true,
   "terminal": {
     "vimMode": false
   },
-  "includePrerelease": false,
-  "switchModelsOnFlag": false
+  "includePrerelease": false
 }
