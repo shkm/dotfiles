@@ -20,18 +20,13 @@ if [ -d "$HOME/.profile.d" ]; then
   done
 fi
 
-# See https://wiki.archlinux.org/title/GNOME/Keyring
-if [ -f "${XDG_RUNTIME_DIR}/gcr/ssh" ]; then
-  # Newer method.
-  # Requires that `gcr-ssh-agent` is running for the user:
-  # systemctl --user enable --now gcr-ssh-agent
-  export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR}/gcr/ssh"
-elif [ -f "${XDG_RUNTIME_DIR}/keyring/ssh" ]; then
-  # Older method.
-  # Uses `gnome-keyring` daemon.
-  # systemctl --user status gnome-keyring
-  export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR}/keyring/ssh"
+
+# Bitwarden (Mac only for now) ssh agent
+bw_sock="$HOME/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock"
+if [ -S "$bw_sock" ]; then
+  export SSH_AUTH_SOCK="$bw_sock"
 fi
+unset bw_sock
 
 # Homebrew
 if [ -d "/opt/homebrew" ]; then
