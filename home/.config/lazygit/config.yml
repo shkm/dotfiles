@@ -3,6 +3,7 @@ gui:
   expandFocusedSidePanel: true
   nerdFontsVersion: "3"
 git:
+  autoFetch: false
   diffRenderers:
     - colorArg: always
       command: delta --paging=never --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
