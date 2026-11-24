@@ -20,6 +20,18 @@ Language rules apply to your discussions with me, comments, etc.
 
 - My Obsidian vault is at `~/notes`. These are just markdown files. When asked to save a note there, put it at the vault root (the structure is mostly flat — e.g. recipes like `couscous.md` live at the root).
 
+## Email and calendar
+
+Both use my Google account (`jamie@schembri.me`) through `ortie` (OAuth token in Keychain).
+
+- **Email:** `himalaya` (Gmail API backend). Add `--json` for machine-readable output.
+- **Calendar:** `calendula`, over Google CalDAV. Default calendar is my Gmail one.
+  - Read: `calendula event list --from YYYY-MM-DD --to YYYY-MM-DD` (add `--json`).
+  - Create: `calendula event create -` with a raw iCalendar VEVENT on stdin.
+  - Other Google calendars: `-k <calendar-id>/events`. No calendar discovery on Google CalDAV.
+  - Don't use the `gcal` backend: ortie's OAuth client has no Calendar API v3 access.
+- Fallback for non-Google calendars (iCloud etc.): Calendar.app via `osascript`.
+
 ## Browser testing in bb
 
 When running inside bb, drive bb's own browser so I can watch in the side panel — not a headless
