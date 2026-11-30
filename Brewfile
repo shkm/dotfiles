@@ -26,7 +26,7 @@ brew "diskonaut"
 
 # Dev tools
 brew "overmind"
-brew "asdf"
+brew "mise"
 brew "git"
 brew "git-delta"
 brew "gh"
