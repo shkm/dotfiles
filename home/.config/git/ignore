@@ -84,6 +84,7 @@ Thumbs.db
 
 docker-compose.override.yml
 .env
+mise.local.toml
 
 .aider*
 
