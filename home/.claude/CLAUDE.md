@@ -10,6 +10,7 @@ Language rules apply to your discussions with me, comments, etc.
 
 ## General
 
+- Read and apply `~/.transient/AGENTS.md` at the start of a session if it exists. It contains machine-local instructions.
 - "Simple" implementations over complex ones. "Simple" means boring, easy to trace, not "clever".
 - Push back with simpler ways of achieving goals when you notice unneeded complexity. KISS + YAGNI.
 - Work with minimum viable deliverables. Splitting up a large feature into smaller features, with each feature adding some small value where possible.
