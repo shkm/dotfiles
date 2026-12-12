@@ -154,7 +154,10 @@
       "git push *"
     ],
     "network": {
-      "allowLocalBinding": true
+      "allowLocalBinding": true,
+      "allowUnixSockets": [
+        "~/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock"
+      ]
     }
   },
   "spinnerVerbs": {
