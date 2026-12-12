@@ -6,10 +6,13 @@
   },
   "permissions": {
     "allow": [
-      "Bash(*)",
+      "Bash(gh *)",
+      "Bash(git fetch *)",
+      "Bash(git pull *)",
+      "Bash(git push *)",
       "mcp__plugin_context7_context7__*",
       "WebSearch",
-      "WebFetch",
+      "WebFetch(domain:*)",
       "Read(~/.ssh/*.pub)"
     ],
     "deny": [
@@ -38,7 +41,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Read|Write|Edit|Bash",
+        "matcher": "Bash|mcp__plugin_context-mode_context-mode__ctx_(execute|batch)",
         "hooks": [
           {
             "type": "command",
@@ -142,7 +145,17 @@
     }
   },
   "sandbox": {
-    "enabled": false
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "excludedCommands": [
+      "gh *",
+      "git fetch *",
+      "git pull *",
+      "git push *"
+    ],
+    "network": {
+      "allowLocalBinding": true
+    }
   },
   "spinnerVerbs": {
     "mode": "replace",
