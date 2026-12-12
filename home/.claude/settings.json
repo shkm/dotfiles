@@ -31,7 +31,6 @@
     ],
     "defaultMode": "acceptEdits",
     "additionalDirectories": [
-      "~/.workspaces",
       "~"
     ]
   },
@@ -167,9 +166,5 @@
   "switchModelsOnFlag": false,
   "terminalProgressBarEnabled": false,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true,
-  "terminal": {
-    "vimMode": false
-  },
   "includePrerelease": false
 }
