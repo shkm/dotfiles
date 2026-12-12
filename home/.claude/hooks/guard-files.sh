@@ -1,6 +1,7 @@
 #!/bin/bash
 # PreToolUse hook for Bash and context-mode's shell tools: blocks destructive commands.
-# Credential paths are covered by the sandbox and Read deny rules in settings.json.
+# Credential paths are covered for Bash by the sandbox and for Read/Edit/Write by
+# deny rules in settings.json. context-mode's tools run outside both.
 
 set -euo pipefail
 

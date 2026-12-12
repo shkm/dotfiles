@@ -30,7 +30,22 @@
       "Read(.kamal/secrets)",
       "Read(**/.env)",
       "Read(**/.env.*)",
-      "Read(~/.bundle/config)"
+      "Read(~/.bundle/config)",
+      "Edit(~/.ssh/**)",
+      "Edit(~/.gnupg/**)",
+      "Edit(~/.aws/**)",
+      "Edit(~/.config/gcloud/**)",
+      "Edit(~/.kube/**)",
+      "Edit(~/.docker/**)",
+      "Edit(~/.config/gh/**)",
+      "Edit(~/.netrc)",
+      "Edit(~/.git-credentials)",
+      "Edit(~/.cargo/credentials*)",
+      "Edit(~/.pypirc)",
+      "Edit(.kamal/secrets)",
+      "Edit(**/.env)",
+      "Edit(**/.env.*)",
+      "Edit(~/.bundle/config)"
     ],
     "defaultMode": "acceptEdits",
     "additionalDirectories": [
