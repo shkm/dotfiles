@@ -151,6 +151,10 @@
   "prefersReducedMotion": true,
   "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "autoCompactEnabled": false,
   "switchModelsOnFlag": false,
   "terminalProgressBarEnabled": false,
