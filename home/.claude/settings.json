@@ -47,7 +47,7 @@
       "Edit(**/.env.*)",
       "Edit(~/.bundle/config)"
     ],
-    "defaultMode": "acceptEdits",
+    "defaultMode": "auto",
     "additionalDirectories": [
       "~"
     ]
