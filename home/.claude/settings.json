@@ -56,7 +56,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Bash|mcp__plugin_context-mode_context-mode__ctx_(execute|batch)",
+        "matcher": "Bash",
         "hooks": [
           {
             "type": "command",
@@ -142,23 +142,14 @@
     "lua-lsp@claude-plugins-official": true,
     "ruby-lsp@claude-plugins-official": true,
     "typesafe@typesafe-ai": true,
-    "cc-plugin-you-should-know@builtin": true,
-    "context-mode@context-mode": true
-  },
+    "cc-plugin-you-should-know@builtin": true  },
   "extraKnownMarketplaces": {
     "typesafe-ai": {
       "source": {
         "source": "github",
         "repo": "typesafe-ai/skills"
       }
-    },
-    "context-mode": {
-      "source": {
-        "source": "github",
-        "repo": "mksglu/context-mode"
-      }
-    }
-  },
+    }  },
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,

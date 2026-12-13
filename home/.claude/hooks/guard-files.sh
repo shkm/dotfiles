@@ -1,13 +1,12 @@
 #!/bin/bash
-# PreToolUse hook for Bash and context-mode's shell tools: blocks destructive commands.
+# PreToolUse hook for Bash: blocks destructive commands.
 # Credential paths are covered for Bash by the sandbox and for Read/Edit/Write by
-# deny rules in settings.json. context-mode's tools run outside both.
+# deny rules in settings.json.
 
 set -euo pipefail
 
-# Bash sends .command, ctx_execute sends .code, ctx_batch sends .commands[].
-# Newlines become ";" so multi-line scripts match the per-command patterns.
-CMD=$(jq -r '.tool_input | (.command // .code // ((.commands // []) | join("\n"))) | gsub("\n"; ";")')
+# Newlines become ";" so multi-line commands match the per-command patterns.
+CMD=$(jq -r '.tool_input.command | gsub("\n"; ";")')
 
 deny() {
   jq -n --arg reason "$1" '{
