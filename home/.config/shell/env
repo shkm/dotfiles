@@ -91,10 +91,6 @@ if [ -d "$PNPM_HOME" ]; then
   export PATH="$PNPM_HOME/bin:$PATH"
 fi
 
-# mise: shims for scripts and GUI apps; interactive shells also run
-# `mise activate` (fish conf.d, ~/.zshenv) for the cd hook.
-export PATH="$XDG_DATA_HOME/mise/shims:$PATH"
-
 # bun
 BUN_INSTALL="${HOME}/.bun"
 if [ -d "$BUN_INSTALL" ]; then

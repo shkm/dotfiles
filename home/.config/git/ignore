@@ -86,6 +86,7 @@ docker-compose.override.yml
 .env
 mise.local.toml
 
+mise.toml
 .aider*
 
 **/.claude/settings.local.json

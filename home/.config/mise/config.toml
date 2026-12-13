@@ -1,7 +1,11 @@
 [tools]
 node = "26.9.0"
-ruby = "4.0.6"
+ruby = "latest"
 pnpm = "12.5.1"
+rust = "latest"
+yarn = "1.22.19"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node", "ruby"]
+experimental = true
+paranoid = false
