@@ -153,15 +153,12 @@
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
-    "excludedCommands": [
-      "git fetch *",
-      "git pull *",
-      "git push *"
-    ],
     "enableWeakerNetworkIsolation": true,
     "filesystem": {
       "allowRead": [
-        "~/.config/gh"
+        "~/.config/gh",
+        "~/.ssh/known_hosts",
+        "~/.ssh/config"
       ],
       "denyWrite": [
         "~/.zshrc",
@@ -185,11 +182,13 @@
         "github.com",
         "api.github.com",
         "uploads.github.com",
-        "*.githubusercontent.com"
+        "*.githubusercontent.com",
+        "tangled.org"
       ],
       "allowLocalBinding": true,
       "allowUnixSockets": [
-        "~/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock"
+        "~/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock",
+        "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
       ]
     }
   },
