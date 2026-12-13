@@ -163,12 +163,23 @@
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
     "excludedCommands": [
-      "gh *",
       "git fetch *",
       "git pull *",
       "git push *"
     ],
+    "enableWeakerNetworkIsolation": true,
+    "filesystem": {
+      "allowRead": [
+        "~/.config/gh"
+      ]
+    },
     "network": {
+      "allowedDomains": [
+        "github.com",
+        "api.github.com",
+        "uploads.github.com",
+        "*.githubusercontent.com"
+      ],
       "allowLocalBinding": true,
       "allowUnixSockets": [
         "~/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock"
