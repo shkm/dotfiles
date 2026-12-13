@@ -167,14 +167,10 @@
         "~/.bashrc",
         "~/.bash_profile",
         "~/.profile",
-        "~/.config/fish",
-        "~/dotfiles/home/.zshrc",
-        "~/dotfiles/home/.zshenv",
-        "~/dotfiles/home/.zprofile",
-        "~/dotfiles/home/.bashrc",
-        "~/dotfiles/home/.bash_profile",
-        "~/dotfiles/home/.profile",
-        "~/dotfiles/home/.config/fish"
+        "~/.config",
+        "~/.local/bin",
+        "~/Library/LaunchAgents",
+        "~/dotfiles/home"
       ]
     },
     "network": {
