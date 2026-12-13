@@ -153,10 +153,11 @@
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
-    "enableWeakerNetworkIsolation": true,
+    "excludedCommands": [
+      "gh *"
+    ],
     "filesystem": {
       "allowRead": [
-        "~/.config/gh",
         "~/.ssh/known_hosts",
         "~/.ssh/config"
       ],
