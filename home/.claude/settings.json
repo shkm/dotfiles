@@ -16,6 +16,11 @@
       "Read(~/.ssh/*.pub)"
     ],
     "deny": [
+      "Bash(gh auth token*)",
+      "Bash(gh alias set*)",
+      "Bash(gh alias import*)",
+      "Bash(gh extension install*)",
+      "Bash(gh ext install*)",
       "Read(~/.ssh/**)",
       "Read(~/.gnupg/**)",
       "Read(~/.aws/**)",
