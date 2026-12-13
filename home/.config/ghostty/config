@@ -1,5 +1,5 @@
 config-file = ~/.config/themes/.ghostty.conf
-font-family = "0xProto Nerd Font Mono"
+font-family = "Recursive Martijn Console"
 keybind = ctrl+|=new_split:right
 keybind = ctrl+_=new_split:down
 
