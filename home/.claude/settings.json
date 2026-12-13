@@ -171,6 +171,22 @@
     "filesystem": {
       "allowRead": [
         "~/.config/gh"
+      ],
+      "denyWrite": [
+        "~/.zshrc",
+        "~/.zshenv",
+        "~/.zprofile",
+        "~/.bashrc",
+        "~/.bash_profile",
+        "~/.profile",
+        "~/.config/fish",
+        "~/dotfiles/home/.zshrc",
+        "~/dotfiles/home/.zshenv",
+        "~/dotfiles/home/.zprofile",
+        "~/dotfiles/home/.bashrc",
+        "~/dotfiles/home/.bash_profile",
+        "~/dotfiles/home/.profile",
+        "~/dotfiles/home/.config/fish"
       ]
     },
     "network": {
