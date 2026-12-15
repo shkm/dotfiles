@@ -50,6 +50,10 @@ fold() {
 
 echo "Linking dotfiles..."
 
+# Tools write their own files into these, so they must be real dirs that we
+# link individual files into, not symlinks into the repo.
+mkdir -p "$HOME/.agents/skills" "$HOME/.bb/skills" "$HOME/.codex"
+
 while IFS= read -r child; do
   name=$(basename "$child")
   [ "$name" = ".DS_Store" ] && continue
