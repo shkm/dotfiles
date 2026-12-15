@@ -59,3 +59,29 @@ while IFS= read -r child; do
   [ "$name" = ".DS_Store" ] && continue
   fold "$child" "$HOME/$name"
 done < <(find "$DOTFILES_HOME" -maxdepth 1 -mindepth 1)
+
+# List symlinks under a dir, skipping other apps' sandboxed data.
+links_in() {
+  find "$1" -mindepth 1 -maxdepth "$2" \
+    \( -name Containers -o -name "Group Containers" \) -prune \
+    -o -type l -print 2>/dev/null || true
+}
+
+# Remove links into the repo whose target was deleted from home/. Only ~
+# and the folders home/ also has are scanned, so private ones like
+# ~/Documents are never read.
+echo "Pruning broken links..."
+{
+  links_in "$HOME" 1
+  while IFS= read -r dir; do
+    dest="$HOME/$(basename "$dir")"
+    if [ -d "$dest" ] && [ ! -L "$dest" ]; then
+      links_in "$dest" 3
+    fi
+  done < <(find "$DOTFILES_HOME" -mindepth 1 -maxdepth 1 -type d)
+} | while IFS= read -r l; do
+  [[ "$(readlink "$l")" == "$DOTFILES_HOME"/* ]] || continue
+  [ -e "$l" ] && continue
+  echo "  prune: $l"
+  rm "$l"
+done
