@@ -7,3 +7,9 @@
 !settings.json
 !hooks/
 !hooks/**
+
+# Links to shared skills in home/.agents/skills
+!skills/
+skills/*
+!skills/email
+!skills/calendar
