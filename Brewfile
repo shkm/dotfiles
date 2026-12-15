@@ -120,3 +120,4 @@ cask "vlc"
 
 # Casks -- Fonts
 cask "font-0xproto-nerd-font"
+cask "font-recursive-mono-nerd-font"

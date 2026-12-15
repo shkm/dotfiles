@@ -79,10 +79,9 @@
   },
   "vim_mode": true,
   "buffer_font_size": 14,
-  "buffer_font_family": "Recursive Martijn Console",
+  "buffer_font_family": "RecMonoDuotone Nerd Font Mono",
   "terminal": {
-    "font_family": "Recursive Martijn Console",
-    "font_fallbacks": ["0xProto Nerd Font Mono"],
+    "font_family": "RecMonoDuotone Nerd Font Mono",
     "font_size": 13,
     // $SHELL is /bin/zsh for GUI-launched apps; pin fish (the login shell).
     "shell": { "program": "/opt/homebrew/bin/fish" },
