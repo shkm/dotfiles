@@ -11,6 +11,19 @@ SETUP_DIR="$DOTFILES_DIR/setup"
 "$SETUP_DIR/symlinks"
 
 # ===========================================================================
+# Machine role
+# ===========================================================================
+
+# Untracked so one repo serves both machines; agent skills read it.
+ROLE_FILE="$HOME/.config/machine-role"
+until [ -f "$ROLE_FILE" ]; do
+  read -rp "Machine role (home/work): " role </dev/tty
+  case "$role" in
+    home|work) echo "$role" > "$ROLE_FILE" ;;
+  esac
+done
+
+# ===========================================================================
 # Shell
 # ===========================================================================
 
